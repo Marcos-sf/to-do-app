@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>To-Do List App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>📝 My To-Do List</h1>
+
+    <!-- Form for adding tasks -->
+    <form id="todoForm">
+      <input type="text" id="taskInput" placeholder="Enter a new task..." required>
+      <button type="submit" id="addBtn">Add Task</button>
+    </form>
+
+    <!-- Task list -->
+    <ul id="taskList"></ul>
+
+    <!-- Controls -->
+    <div class="controls">
+      <button id="clearCompleted">Clear Completed</button>
+      <button id="clearAll">Clear All</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
